@@ -1,0 +1,20 @@
+{
+  "name": "detailed-luxury-car-detailing",
+  "version": "1.0.0",
+  "description": "Luxury Car Detailing & Ceramic Coating template imported from https://detailed-template.framer.website/",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "keywords": [
+    "car-detailing",
+    "framer",
+    "luxury-portfolio",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Raza · Car Enthusiast, Social Media Manager &amp; Communications Expert</title>
+  <meta name="description" content="Portfolio and CV of Ahmed Raza. Automotive Enthusiast, Social Media Manager, and Communications Specialist experienced in CRM management, telesales, and business development.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Google Fonts & Fontshare for Clash Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Clash Display"', 'sans-serif'],
+          },
+          colors: {
+            dark: {
+              950: '#070708',
+              900: '#0d0d0e',
+              850: '#121214',
+              800: '#18181b',
+              700: '#27272a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #080809;
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .font-display {
+      font-family: 'Clash Display', sans-serif;
+    }
+    .glass-nav {
+      background: rgba(13, 13, 14, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .card-glass {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    }
+    .card-glass:hover {
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+    .glow-effect {
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0) 70%);
+      pointer-events: none;
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, opacity 0.3s ease, padding 0.3s ease;
+      opacity: 0;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 250px;
+      opacity: 1;
+      padding-top: 0.75rem;
+      padding-bottom: 0.25rem;
+    }
+    .faq-item.active .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="selection:bg-white selection:text-black">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="./#hero" class="flex items-center gap-2.5 group">
+        <img src="assets/images/logo.svg" alt="Ahmed Raza Logo" class="w-6 h-6 object-contain group-hover:scale-105 transition-transform duration-300">
+        <span class="font-display text-xl font-medium tracking-tight text-white">Ahmed Raza</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-sm text-neutral-400 font-medium">
+        <a href="#services" class="hover:text-white transition-colors duration-200">Expertise</a>
+        <a href="#about" class="hover:text-white transition-colors duration-200">Experience</a>
+        <a href="#skills" class="hover:text-white transition-colors duration-200">Skills</a>
+        <a href="#faq" class="hover:text-white transition-colors duration-200">Q&amp;A</a>
+        <a href="quote.html" class="hover:text-white transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- CTA Button & Mobile Toggle -->
+      <div class="flex items-center gap-4">
+        <a href="quote.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-medium bg-white text-black hover:bg-neutral-200 transition-all duration-200 shadow-sm hover:shadow-white/20 active:scale-95">
+          Get in Touch
+        </a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-neutral-400 hover:text-white focus:outline-none" aria-label="Toggle menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-6 border-t border-neutral-800 bg-[#0d0d0e]/95 backdrop-blur-xl">
+      <div class="flex flex-col gap-4 text-base text-neutral-300 font-medium pt-3">
+        <a href="#services" class="mobile-link py-1 hover:text-white">Expertise</a>
+        <a href="#about" class="mobile-link py-1 hover:text-white">Experience</a>
+        <a href="#skills" class="mobile-link py-1 hover:text-white">Skills</a>
+        <a href="#faq" class="mobile-link py-1 hover:text-white">Q&amp;A</a>
+        <a href="quote.html" class="mobile-link py-1 hover:text-white">Contact</a>
+        <a href="quote.html" class="inline-flex items-center justify-center py-3 rounded-full text-sm font-medium bg-white text-black hover:bg-neutral-200 transition-all mt-2">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative pt-36 pb-20 md:pt-44 md:pb-28 overflow-hidden">
+    <div class="glow-effect top-10 left-1/2 -translate-x-1/2"></div>
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 text-center relative z-10">
+      
+      <!-- Persona Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-6">
+        <span class="w-2 h-2 rounded-full bg-white"></span>
+        <span class="text-xs font-medium uppercase tracking-widest text-neutral-300">Car Enthusiast · Social Media Manager · Communications Expert</span>
+      </div>
+
+      <!-- Short Headline -->
+      <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-medium tracking-tight text-white leading-[1.08] max-w-3xl mx-auto">
+        Automotive Media &amp; Strategy.
+      </h1>
+
+      <!-- Short Subtitle -->
+      <p class="mt-5 text-base sm:text-lg text-neutral-400 max-w-xl mx-auto leading-relaxed">
+        Ahmed Raza. Driving digital growth through CRM discipline, persuasive communication, and genuine automotive passion.
+      </p>
+
+      <!-- Buttons -->
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="quote.html" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-full text-base font-medium bg-white text-black hover:bg-neutral-200 transition-all duration-200 shadow-md hover:scale-[1.02] active:scale-95">
+          Work with me
+        </a>
+        <a href="#about" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full text-base font-medium bg-white/5 text-white hover:bg-white/10 border border-white/10 transition-all duration-200">
+          View Experience
+        </a>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="mt-12 relative max-w-5xl mx-auto rounded-3xl overflow-hidden border border-white/10 bg-neutral-900/50 shadow-2xl">
+        <img src="assets/images/hero-car.png" alt="Performance sports car" class="w-full h-auto object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none flex items-end p-6 sm:p-10">
+          <div class="flex items-center gap-4 text-left">
+            <img src="assets/images/ahmed-profile.jpg" alt="Ahmed Raza" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/20 shadow-xl">
+            <div>
+              <div class="text-white font-display text-lg sm:text-xl font-medium">Ahmed Raza</div>
+              <div class="text-neutral-400 text-xs sm:text-sm">Bahria Homes Pakistan · Open to Global Remote Roles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / CORE PILLARS SECTION -->
+  <section id="services" class="py-20 relative border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-block text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-3">Core Pillars</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-white">
+          Passion Meets Strategic Communication
+        </h2>
+        <p class="mt-3 text-neutral-400 text-sm sm:text-base">
+          Converting automotive culture and client communication into clear business results.
+        </p>
+      </div>
+
+      <!-- 3 Pillar Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Pillar 1 -->
+        <div class="card-glass rounded-3xl overflow-hidden p-6 sm:p-7 flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div>
+            <div class="rounded-2xl overflow-hidden mb-6 aspect-[4/3] bg-neutral-900 border border-white/5">
+              <img src="assets/images/service-entry.png" alt="Social Media Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h3 class="font-display text-2xl font-medium text-white mb-2">Social Media Management</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              Organic community engagement, content scheduling, and automotive storytelling.
+            </p>
+          </div>
+          <a href="quote.html?service=social" class="inline-flex items-center justify-between w-full py-3 px-5 rounded-full bg-white/5 hover:bg-white text-neutral-200 hover:text-black border border-white/10 hover:border-transparent text-sm font-medium transition-all duration-200">
+            <span>Collaborate on Social</span>
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="card-glass rounded-3xl overflow-hidden p-6 sm:p-7 flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div>
+            <div class="rounded-2xl overflow-hidden mb-6 aspect-[4/3] bg-neutral-900 border border-white/5">
+              <img src="assets/images/service-maintenance.png" alt="Client Relations and Telesales" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h3 class="font-display text-2xl font-medium text-white mb-2">Client Relations &amp; Telesales</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              Cold calling, rate negotiations, load bookings, and client relationship management.
+            </p>
+          </div>
+          <a href="quote.html?service=telesales" class="inline-flex items-center justify-between w-full py-3 px-5 rounded-full bg-white/5 hover:bg-white text-neutral-200 hover:text-black border border-white/10 hover:border-transparent text-sm font-medium transition-all duration-200">
+            <span>Discuss Sales Roles</span>
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="card-glass rounded-3xl overflow-hidden p-6 sm:p-7 flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div>
+            <div class="rounded-2xl overflow-hidden mb-6 aspect-[4/3] bg-neutral-900 border border-white/5">
+              <img src="assets/images/service-full.png" alt="CRM Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h3 class="font-display text-2xl font-medium text-white mb-2">CRM &amp; Lead Management</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-6">
+              Hands on mastery of Zoho CRM, Zendesk, ticket resolution, and lead tracking.
+            </p>
+          </div>
+          <a href="quote.html?service=crm" class="inline-flex items-center justify-between w-full py-3 px-5 rounded-full bg-white/5 hover:bg-white text-neutral-200 hover:text-black border border-white/10 hover:border-transparent text-sm font-medium transition-all duration-200">
+            <span>Explore CRM Solutions</span>
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWREEL SECTION -->
+  <section id="showreel" class="py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="relative rounded-3xl overflow-hidden border border-white/10 bg-neutral-900 aspect-video md:aspect-[21/9] max-h-[460px] flex items-center justify-center group cursor-pointer" onclick="openVideoModal()">
+        <img src="assets/images/showreel-thumb.png" alt="Automotive Media Showreel" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-black/50 group-hover:bg-black/40 transition-colors"></div>
+        
+        <div class="relative z-10 text-center px-4">
+          <div class="w-16 h-16 rounded-full bg-white/15 backdrop-blur-md border border-white/30 flex items-center justify-center mx-auto mb-3 shadow-xl group-hover:scale-110 group-hover:bg-white group-hover:text-black transition-all duration-300">
+            <svg class="w-6 h-6 ml-0.5 fill-current" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+          <div class="text-white font-display text-xl sm:text-2xl font-medium">Watch Portfolio Highlight Reel</div>
+          <p class="text-neutral-400 text-xs sm:text-sm mt-1">Automotive media highlights and communication case studies</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS COUNTERS -->
+  <section class="py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+        
+        <!-- Stat 1 -->
+        <div class="card-glass rounded-2xl p-6 sm:p-7 text-center">
+          <div class="font-display text-4xl sm:text-5xl font-medium text-white mb-2">
+            <span class="counter" data-target="8">0</span>+
+          </div>
+          <div class="text-sm font-medium text-neutral-400">Months Pro Dispatch</div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="card-glass rounded-2xl p-6 sm:p-7 text-center">
+          <div class="font-display text-4xl sm:text-5xl font-medium text-white mb-2">
+            <span class="counter" data-target="100">0</span>%
+          </div>
+          <div class="text-sm font-medium text-neutral-400">CRM Accuracy</div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="card-glass rounded-2xl p-6 sm:p-7 text-center">
+          <div class="font-display text-4xl sm:text-5xl font-medium text-white mb-2 flex items-center justify-center gap-1">
+            <span class="text-white text-3xl sm:text-4xl">★</span>
+            <span class="counter-decimal" data-target="5.00">0.00</span>
+          </div>
+          <div class="text-sm font-medium text-neutral-400">Client Satisfaction</div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="card-glass rounded-2xl p-6 sm:p-7 text-center">
+          <div class="font-display text-4xl sm:text-5xl font-medium text-white mb-2">
+            <span class="counter" data-target="100">0</span>%
+          </div>
+          <div class="text-sm font-medium text-neutral-400">Automotive Passion</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION SECTION (`#about`) -->
+  <section id="about" class="py-20 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      
+      <!-- Headline -->
+      <div class="max-w-2xl mb-14">
+        <span class="inline-block text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">Track Record</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-white">
+          Professional Experience
+        </h2>
+      </div>
+
+      <!-- Experience Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Experience 1 -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">2025 · 8 Months</div>
+            <h3 class="font-display text-xl font-medium text-white mb-1">Business Developer</h3>
+            <div class="text-xs text-neutral-400 font-medium mb-4">HSQ Enterprises Truck Dispatch</div>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Managed customer outreach, closed sales, negotiated freight rates with shippers and carriers, and kept accurate CRM records.
+            </p>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">2023 to 2024</div>
+            <h3 class="font-display text-xl font-medium text-white mb-1">Intermediate ICS</h3>
+            <div class="text-xs text-neutral-400 font-medium mb-4">Computer Science Major</div>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Solid grounding in computing, databases, data management, and logical workflows supporting CRM operations.
+            </p>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="card-glass rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">Enthusiast Core</div>
+            <h3 class="font-display text-xl font-medium text-white mb-1">Media &amp; Car Culture</h3>
+            <div class="text-xs text-neutral-400 font-medium mb-4">Creative Digital Communication</div>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Technical automotive literacy combined with digital content creation, traveling, gardening, and singing.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Candidate Banner -->
+      <div class="mt-8 rounded-3xl overflow-hidden border border-white/10 relative max-h-[380px] bg-neutral-900">
+        <img src="assets/images/detailer-work.png" alt="Automotive craftsmanship" class="w-full h-full object-cover opacity-30">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent flex items-center p-8 sm:p-12">
+          <div class="max-w-xl">
+            <span class="text-xs uppercase tracking-widest text-neutral-400 font-semibold mb-2 block">Candidate Profile</span>
+            <h4 class="font-display text-2xl sm:text-3xl font-medium text-white mb-2">Ready to Deliver From Day One</h4>
+            <p class="text-neutral-300 text-sm leading-relaxed mb-6">
+              Hands on experience using CRM systems to manage customer data, track leads, and handle follow ups to build strong relationships.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="quote.html" class="inline-flex items-center px-6 py-2.5 rounded-full text-sm font-medium bg-white text-black hover:bg-neutral-200 transition-all duration-200">
+                Contact Ahmed Raza
+              </a>
+              <a href="tel:+923096199463" class="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium bg-white/10 text-white hover:bg-white/20 transition-all duration-200">
+                Call +92 309 6199463
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION (`#skills`) -->
+  <section id="skills" class="py-20 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-block text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">Competencies</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-white">
+          Verified Skill Stack
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Skill Group 1 -->
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-4">Core Sales &amp; CRM</h3>
+          <ul class="space-y-2 text-sm text-neutral-400">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>CRM Zoho &amp; Zendesk</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Lead Generation &amp; Follow Ups</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Telesales &amp; Cold Calling</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Client Relationship Mgmt</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Negotiation Skills</li>
+          </ul>
+        </div>
+
+        <!-- Skill Group 2 -->
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-4">Technical &amp; Tools</h3>
+          <ul class="space-y-2 text-sm text-neutral-400">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Ticketing Systems</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Data Entry &amp; Reporting</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>MS Office Excel Word Outlook</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Google Sheets &amp; Docs</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Email Handling</li>
+          </ul>
+        </div>
+
+        <!-- Skill Group 3 -->
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-4">Dispatch &amp; Operations</h3>
+          <ul class="space-y-2 text-sm text-neutral-400">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Load Booking &amp; Coordination</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Shipper &amp; Carrier Relations</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Order Tracking</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Problem Solving</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Time Management</li>
+          </ul>
+        </div>
+
+        <!-- Skill Group 4 -->
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-4">Soft Skills &amp; Media</h3>
+          <ul class="space-y-2 text-sm text-neutral-400">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Professional Communication</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Active Listening &amp; Empathy</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Multitasking &amp; Organization</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Automotive Culture Insight</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>Team Collaboration</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION (`#faq`) -->
+  <section id="faq" class="py-20 border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      
+      <div class="text-center mb-14">
+        <span class="inline-block text-xs font-semibold uppercase tracking-widest text-neutral-400 mb-2">Q&amp;A</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-white">
+          Questions &amp; Answers
+        </h2>
+      </div>
+
+      <!-- Accordion -->
+      <div class="space-y-4">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item card-glass rounded-2xl px-6 py-5 cursor-pointer transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="text-base font-medium text-white">What roles is Ahmed open to?</h3>
+            <svg class="faq-chevron w-5 h-5 text-neutral-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-neutral-400 text-sm leading-relaxed">
+            Open to telesales, client communications, CRM management, and social media manager roles across automotive and technology sectors.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item card-glass rounded-2xl px-6 py-5 cursor-pointer transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="text-base font-medium text-white">Which CRM systems do you use?</h3>
+            <svg class="faq-chevron w-5 h-5 text-neutral-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-neutral-400 text-sm leading-relaxed">
+            Zoho CRM, Zendesk, ticketing tools, MS Office Excel, Google Sheets, and dispatch management systems.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item card-glass rounded-2xl px-6 py-5 cursor-pointer transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="text-base font-medium text-white">How does automotive passion benefit brands?</h3>
+            <svg class="faq-chevron w-5 h-5 text-neutral-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-neutral-400 text-sm leading-relaxed">
+            Authentic knowledge of car culture, terminology, and enthusiast expectations ensures content resonates with drivers and collectors.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item card-glass rounded-2xl px-6 py-5 cursor-pointer transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="text-base font-medium text-white">What was your role at HSQ Enterprises?</h3>
+            <svg class="faq-chevron w-5 h-5 text-neutral-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-neutral-400 text-sm leading-relaxed">
+            Outbound calling, closing freight deals, negotiating rates with shippers and carriers, and maintaining complete CRM records.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item card-glass rounded-2xl px-6 py-5 cursor-pointer transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="text-base font-medium text-white">Are you available for international remote roles?</h3>
+            <svg class="faq-chevron w-5 h-5 text-neutral-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </div>
+          <div class="faq-answer text-neutral-400 text-sm leading-relaxed">
+            Yes. Based in Bahria Homes Pakistan with dedicated connectivity and computer science training for remote global collaboration.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA BANNER -->
+  <section class="py-16 relative">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="relative rounded-3xl overflow-hidden border border-white/10 bg-neutral-900 p-8 sm:p-14 text-center">
+        <!-- Background Image -->
+        <img src="assets/images/cta-car.png" alt="Luxury car visual" class="absolute inset-0 w-full h-full object-cover opacity-20">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-black/60"></div>
+        
+        <div class="relative z-10 max-w-xl mx-auto">
+          <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-white">
+            Ready to Connect?
+          </h2>
+          <p class="mt-3 text-neutral-400 text-sm sm:text-base leading-relaxed">
+            Reach out today to discuss open roles, campaigns, or collaboration.
+          </p>
+          <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="quote.html" class="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-medium bg-white text-black hover:bg-neutral-200 transition-all duration-200 shadow-xl active:scale-95">
+              Contact Ahmed Raza
+            </a>
+            <a href="mailto:ahmedrazastudio9@gmail.com" class="inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium bg-white/10 text-white hover:bg-white/20 transition-all duration-200">
+              Email Ahmed
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 pt-14 pb-12 bg-[#060607]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/5">
+        
+        <!-- Brand Col -->
+        <div class="md:col-span-2">
+          <a href="./#hero" class="flex items-center gap-2.5 group mb-4">
+            <img src="assets/images/logo.svg" alt="Ahmed Raza" class="w-6 h-6 object-contain">
+            <span class="font-display text-xl font-medium tracking-tight text-white">Ahmed Raza</span>
+          </a>
+          <p class="text-neutral-400 text-sm max-w-sm leading-relaxed mb-6">
+            Car Enthusiast · Social Media Manager · Communications Expert. Delivering results in client relationship management and automotive media.
+          </p>
+          <div class="space-y-2">
+            <a href="mailto:ahmedrazastudio9@gmail.com" class="flex items-center text-sm text-neutral-300 hover:text-white transition-colors">
+              <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+              </svg>
+              ahmedrazastudio9@gmail.com
+            </a>
+            <a href="tel:+923096199463" class="flex items-center text-sm text-neutral-300 hover:text-white transition-colors">
+              <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              +92 309 6199463
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-neutral-400">
+            <li><a href="#services" class="hover:text-white transition-colors">Expertise</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">Experience</a></li>
+            <li><a href="#skills" class="hover:text-white transition-colors">Skills</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">Q&amp;A</a></li>
+            <li><a href="quote.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social & Contact -->
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Connect</h4>
+          <ul class="space-y-2.5 text-sm text-neutral-400">
+            <li><a href="mailto:ahmedrazastudio9@gmail.com" class="hover:text-white transition-colors">Email Ahmed</a></li>
+            <li><a href="tel:+923096199463" class="hover:text-white transition-colors">Call or WhatsApp</a></li>
+            <li><span class="text-neutral-500">Bahria Homes Pakistan</span></li>
+            <li><a href="quote.html" class="hover:text-white transition-colors text-white">Send Direct Message</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-400 gap-4">
+        <div>© Ahmed Raza. All rights reserved.</div>
+        <div class="flex items-center gap-4">
+          <span>Automotive Media &amp; Communications</span>
+          <span>·</span>
+          <a href="quote.html" class="hover:text-white transition-colors">Hire Ahmed</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div id="videoModal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="relative w-full max-w-4xl bg-neutral-900 rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+      <button onclick="closeVideoModal()" class="absolute top-4 right-4 z-10 p-2 rounded-full bg-black/60 text-white hover:bg-black/90 transition-colors" aria-label="Close modal">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="aspect-video w-full bg-black flex items-center justify-center">
+        <iframe id="videoIframe" class="w-full h-full" src="" title="Portfolio Reel" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // FAQ Accordion
+    function toggleFaq(element) {
+      const isActive = element.classList.contains('active');
+      document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+      if (!isActive) {
+        element.classList.add('active');
+      }
+    }
+
+    // Video modal
+    function openVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('videoIframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1';
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('videoIframe');
+      iframe.src = '';
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Stats counter animation on viewport entry
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          // Animate integers
+          document.querySelectorAll('.counter').forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const duration = 2000;
+            const start = performance.now();
+            const animate = (now) => {
+              const elapsed = now - start;
+              const progress = Math.min(elapsed / duration, 1);
+              const easeOut = 1 - Math.pow(1 - progress, 3);
+              const current = progress >= 1 ? target : Math.floor(easeOut * target);
+              counter.textContent = current.toLocaleString();
+              if (progress < 1) requestAnimationFrame(animate);
+            };
+            requestAnimationFrame(animate);
+          });
+          // Animate decimals
+          document.querySelectorAll('.counter-decimal').forEach(counter => {
+            const target = parseFloat(counter.getAttribute('data-target'));
+            const duration = 2000;
+            const start = performance.now();
+            const animate = (now) => {
+              const elapsed = now - start;
+              const progress = Math.min(elapsed / duration, 1);
+              const easeOut = 1 - Math.pow(1 - progress, 3);
+              const current = progress >= 1 ? target.toFixed(2) : (easeOut * target).toFixed(2);
+              counter.textContent = current;
+              if (progress < 1) requestAnimationFrame(animate);
+            };
+            requestAnimationFrame(animate);
+          });
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.3 });
+
+    const statsSection = document.querySelector('.counter')?.closest('section');
+    if (statsSection) observer.observe(statsSection);
+  </script>
+</body>
+</html>
